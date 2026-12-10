@@ -156,6 +156,7 @@ _You use these to work with SNMP easier._
 - [OIDrage](https://github.com/patrickscottbest/OIDrage) - A lightweight standalone SNMPd mimic server based on any snmpwalk output. Easily scales to mock thousands of servers.
 
 ### GUIs
+- [MIB Viewer Desktop](https://mib-viewer.com/products/mib-viewer-desktop/) - Free MIB browser for Windows and macOS. Unlimited MIB imports, SNMPv3 support, send/receive traps, device discovery and real-time monitoring.
 - [tkmib](http://www.net-snmp.org/) - A perl/Tk interactive graphical MIB browser for SNMP.
 - [agentpp/MIB Designer](https://www.agentpp.com/tools/mibdesigner.html) - Use MIB Designer to create, edit, manage, and explore SMI specifications (`Commercial`).
 - [agentpp/MIB Explorer Pro](https://www.agentpp.com/tools/mibexplorer.html) - Use MIB Explorer to browse, configure, test&debug, monitor, and discover SNMPv1/2c/3 entities.
@@ -224,6 +225,7 @@ __[⬆ back to top](#contents)__
 
 
 ## MIB repositories
+- [mib-viewer.com](https://mib-viewer.com) - Online database with 20,000 SNMP MIBs representing 2,700,000 OIDs. It also allows users to upload and parse MIB files in the browser.
 - [hsnodgrass/snmp_mib_archive](https://github.com/hsnodgrass/snmp_mib_archive) - An archive of over 3000 unique SNMP MIBs.
 - [kcsinclair/mibs](https://github.com/kcsinclair/mibs) - Another collection of MIBS used for SNMP. Make sure to clone the repository to see the full list of MIBs.
 - [mibdepot.com](http://www.mibdepot.com) - mibDepot is a free service to the SNMP community and offers a dictionary of MIBs and a unique-in-the-industry Search Engine with over 12,000 SNMP MIBs representing over 1,800,000 MIB object definitions.
