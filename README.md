@@ -243,7 +243,7 @@ __[⬆ back to top](#contents)__
 ## Miscellaneous
 _Items that belong on the list but difficult to classify._
 
-- [SNMPLink.org](http://snmplink.org/) - SNMPlink.org provides links and information about SNMP, MIB (Management Information Base), Network Management and Network Monitoring.
+- [MikroRadius - MikroTik Logging & SNMP Guide](https://mikroradius.com/blog/mikrotik-logging-snmp-monitor-everything-on-your-router) - Practical guide to RouterOS SNMP v2c/v3 configuration, key OIDs, remote syslog, and Grafana monitoring.
 - [SNMPTools.net](https://www.snmptools.net/) - SNMPTools.net provides links and information about SNMP applications, toolkits, gateways, simulators, MIB browsers and many more.
 
 __[⬆ back to top](#contents)__
